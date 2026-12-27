@@ -27,6 +27,7 @@ int main(int argc, char *argv[])
         return 1;
     }
     print_stats(arr, n);
+    printf("非空行数: %d\n", count_nonempty_lines(argv[1]));
     sort_by_score(arr, n);
     printf("\n按成绩从高到低排序:\n");
     for (i = 0; i < n; i++) {

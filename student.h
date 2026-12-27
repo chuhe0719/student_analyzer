@@ -12,5 +12,6 @@ typedef struct {
 int load_students(const char *path, Student *arr, int max);
 void print_stats(const Student *arr, int n);
 void sort_by_score(Student *arr, int n);
+int count_nonempty_lines(const char *path);
 
 #endif
